@@ -51,6 +51,7 @@ Below is a comparative breakdown of top identity verification vendors, sorted by
 | ⚖️ **[Sumsub](https://sumsub.com/)** | **$120M Valuation** (~$85M–$100M ARR) | **$1.35** per check ($149/mo minimum) | **14-day free trial** (Includes **50 free verifications**) | All-in-one verification platform for KYC, KYB, AML, and crypto transaction monitoring. |
 | ⚡ **[Shufti Pro](https://shuftipro.com/)** | **$80M Valuation** (~$20M Revenue) | **$1.00** per verification (Pay-as-you-go) | **Free Forever Tier**: **10 free verifications/month** | Global identity checks supporting 10,000+ document types across 150+ languages. |
 | 📦 **[ComplyCube](https://www.complycube.com/)** | **~$3M Revenue** (Venture Backed) | **$1.20** per check ($99/mo starting commitment) | **14-day free trial** with starter verification credits | User-friendly identity verification and AML compliance platform for startups and SMEs. |
+| 🇨🇭 **[secuveri](https://secuveri.com/)** | Early-stage startup (secuveri GmbH, Zug, founded 2026) | **CHF 0.89** per identity verification, **CHF 0.29** per age check (pay-as-you-go) | **50 free verifications/month** + free sandbox | Swiss KYC and age verification API: ID and NFC chip checks, liveness and face match, sanctions/PEP screening; data stored in the EU. |
 
 ---
 
